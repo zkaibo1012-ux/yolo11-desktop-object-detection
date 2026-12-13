@@ -1,0 +1,4 @@
+cup
+bottle
+mouse
+keyboard

@@ -1,0 +1,4 @@
+model,count,mean_ms,images_per_second
+pretrained,55,4.68,213.45
+scheme_a,55,4.43,225.73
+scheme_b,55,4.29,233.27

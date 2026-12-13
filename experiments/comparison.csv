@@ -1,0 +1,11 @@
+model,class,AP50-95,AP50
+pretrained,all,0.507634,0.759132
+pretrained,cup,0.800000,1.000000
+pretrained,bottle,0.534983,0.834983
+pretrained,mouse,0.257343,0.527327
+pretrained,keyboard,0.438210,0.674219
+finetuned,all,0.127337,0.248875
+finetuned,cup,0.103810,0.250000
+finetuned,bottle,0.032660,0.097260
+finetuned,mouse,0.130318,0.253388
+finetuned,keyboard,0.242562,0.394849
